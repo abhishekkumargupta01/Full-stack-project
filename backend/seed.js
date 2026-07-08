@@ -64,6 +64,86 @@ const importData = async () => {
         imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
         ratings: 4.5,
         numReviews: 89
+      },
+      {
+        name: 'Smart Fitness Watch',
+        description: 'Track your health and stay connected on the go.',
+        price: 199.99,
+        category: 'Electronics',
+        stock: 25,
+        imageUrl: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.6,
+        numReviews: 132
+      },
+      {
+        name: 'Espresso Coffee Machine',
+        description: 'Brew cafe-quality espresso right in your kitchen.',
+        price: 349.50,
+        category: 'Appliances',
+        stock: 12,
+        imageUrl: 'https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.7,
+        numReviews: 45
+      },
+      {
+        name: 'Ergonomic Office Desk',
+        description: 'Adjustable height desk for a healthier workspace.',
+        price: 450.00,
+        category: 'Furniture',
+        stock: 5,
+        imageUrl: 'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.3,
+        numReviews: 18
+      },
+      {
+        name: 'RGB Gaming Mouse',
+        description: 'High precision optical sensor with customizable lighting.',
+        price: 59.99,
+        category: 'Electronics',
+        stock: 40,
+        imageUrl: 'https://images.unsplash.com/photo-1527814050087-10df3a1b83d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.4,
+        numReviews: 67
+      },
+      {
+        name: 'Mechanical Keyboard',
+        description: 'Tactile switches for an unparalleled typing experience.',
+        price: 129.99,
+        category: 'Electronics',
+        stock: 20,
+        imageUrl: 'https://images.unsplash.com/photo-1595225476474-87563907a212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.8,
+        numReviews: 104
+      },
+      {
+        name: 'Portable Bluetooth Speaker',
+        description: 'Compact design with powerful, room-filling sound.',
+        price: 75.00,
+        category: 'Electronics',
+        stock: 35,
+        imageUrl: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.5,
+        numReviews: 55
+      },
+      {
+        name: 'Modern Table Lamp',
+        description: 'Sleek and elegant lighting for your bedside or study.',
+        price: 45.00,
+        category: 'Home Decor',
+        stock: 18,
+        imageUrl: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.1,
+        numReviews: 29
+      },
+      {
+        name: 'Running Shoes Men',
+        description: 'Lightweight and breathable for your daily runs.',
+        price: 110.00,
+        category: 'Clothing',
+        stock: 22,
+        imageUrl: 'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.7,
+        numReviews: 76
       }
     ];
 
